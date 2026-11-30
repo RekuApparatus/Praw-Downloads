@@ -4,7 +4,7 @@ Praw is a Windows x64 desktop workspace for local AI and creative tools.
 
 ## Download updates
 
-Open **[Releases](https://github.com/RekuApparatus/Praw-Downloads/releases)** and expand **Assets** on the newest release. The first release is being prepared; if no releases are listed, no download is available yet.
+Open **[Releases](https://github.com/RekuApparatus/Praw-Downloads/releases)** and expand **Assets** on the newest release. The current release is **[Praw 0.2.1 beta](https://github.com/RekuApparatus/Praw-Downloads/releases/tag/v0.2.1-beta.1)**.
 
 - **Praw-Offline-Updater.zip**: the complete update window for an existing installed Praw beta. Extract the whole ZIP before opening **Update Praw.exe**.
 - **Praw-<version>.prawupdate**: the signed application update package. Use it with the update window.
